@@ -10,6 +10,7 @@ string device_manufacturer       # Name of the device manufacturer
 string device_name               # Name of the device
 string device_type               # Type or purpose of the device (e.g., heart rate sensor, pressure mat)
 string device_serial_number      # Serial number for identification
+string device_firmware           # Firmware version running on the device (e.g. "2.4.1"); empty if unknown
 
 # Environmental requirements
 float32 minimal_operation_temperature    # Minimal operating temperature [°C]
